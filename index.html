@@ -3,67 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Özel Güvenlik+ Gizlilik Politikası | Dinç Yazılım ve Teknoloji</title>
+<title>Özel Güvenlik+ Gizlilik Politikası | Dinç Yazılım Stüdyosu</title>
+<meta name="description" content="Özel Güvenlik+ Android uygulamasının gizlilik politikası. Dinç Yazılım Stüdyosu.">
+<meta name="theme-color" content="#1E3A7B">
 <style>
-body{margin:0;background:#0A1A33;color:#F3F6FB;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:28px 18px 48px}
-h1{color:#FFD84D;font-size:26px;line-height:1.25;margin:0 0 4px}
-h2{color:#FFD84D;font-size:18px;margin:28px 0 6px}
-.firma{color:#9FB0C9;font-weight:600;margin:0}
-.tarih{color:#9FB0C9;font-size:14px;margin:6px 0 20px}
-a{color:#FFD84D}
-li{margin:4px 0}
-footer{margin-top:36px;padding-top:16px;border-top:1px solid #1E3358;color:#9FB0C9;font-size:14px}
+:root{--mavi:#1E3A7B;--turuncu:#F28C28;--zemin:#EEF1F8;--kart:#FFFFFF;--yazi:#14213D;--soluk:#5B6788;--cizgi:#1E3A7B;--baslik:#1E3A7B;--bag:#1E3A7B}
+@media (prefers-color-scheme:dark){:root{--zemin:#0A1230;--kart:#111E44;--yazi:#F2F4FA;--soluk:#9AA8CC;--cizgi:#2D4790;--baslik:#9DB4F2;--bag:#FFC27A}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+header{background:var(--mavi);color:#fff;padding:26px 16px 22px}
+header .ic{max-width:760px;margin:0 auto}
+header h1{margin:0;font-size:26px;line-height:1.25;font-weight:800;letter-spacing:.2px}
+header h1 span{color:var(--turuncu)}
+header .alt{margin:4px 0 0;font-size:17px;font-weight:600;opacity:.92}
+header .cubuk{width:64px;height:3px;background:var(--turuncu);border-radius:2px;margin:14px 0 12px}
+header .firma{margin:0;font-size:14px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;opacity:.9}
+main{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+.tarih{color:var(--soluk);font-size:14px;font-weight:600;margin:0 0 14px}
+.kart{background:var(--kart);border:1.5px solid var(--cizgi);border-radius:16px;padding:6px 18px 10px}
+h2{color:var(--baslik);font-size:17px;line-height:1.35;margin:18px 0 4px}
+p{margin:0 0 6px}
+ul{margin:4px 0 6px;padding-left:20px}
+li{margin:3px 0}
+a{color:var(--bag);font-weight:600}
+footer{max-width:760px;margin:0 auto;padding:0 16px 32px;color:var(--soluk);font-size:14px}
 </style>
 </head>
 <body>
+<header>
+<div class="ic">
+<h1>Özel Güvenlik<span>+</span></h1>
+<p class="alt">Gizlilik Politikası</p>
+<div class="cubuk"></div>
+<p class="firma">Dinç Yazılım Stüdyosu · Kemal Dinç</p>
+</div>
+</header>
 <main>
-<h1>Özel Güvenlik+ Gizlilik Politikası</h1>
-<p class="firma">Dinç Yazılım ve Teknoloji · Kemal Dinç</p>
-<p class="tarih">Yürürlük tarihi: 14 Aralık 2026</p>
+<p class="tarih">Yürürlük tarihi: 15 Aralık 2026</p>
+<div class="kart">
+<p style="margin-top:14px">Bu politika, Dinç Yazılım Stüdyosu tarafından geliştirilen Özel Güvenlik<span style="color:var(--turuncu);font-weight:700">+</span> Android uygulamasının bilgilerinizi nasıl kullandığını açıklar.</p>
 
-<p>Bu politika, Dinç Yazılım ve Teknoloji tarafından geliştirilen Özel Güvenlik+ Android uygulamasının bilgilerinizi nasıl kullandığını açıklar.</p>
+<h2>1. Verileriniz telefonunuzda</h2>
+<p>Girdiğiniz bilgiler yalnızca telefonunuzda, uygulamanın kendi alanında saklanır: profil, vardiya, devriye, mesai ve maaş, izin, kimlik kartı tarihi, notlar, tutanaklar, kişiler, kariyer bilgileri, fotoğraflar ve sınav sonuçları. Uygulamanın sunucusu yoktur, hesap açılmaz; bu bilgiler bize ulaşmaz.</p>
 
-<h2>1. Girdiğiniz bilgiler yalnızca telefonunuzda kalır</h2>
-<p>Uygulamaya girdiğiniz bilgiler yalnızca kendi telefonunuzda saklanır. Bunlar ad soyad, çalıştığınız firma ve görev yeri, vardiya takvimi, maaş ve mesai bilgileri, notlar, tutanaklar, acil durum kişileri, kariyer bilgileri, isteğe bağlı profil fotoğrafı ve olay tutanaklarına eklediğiniz fotoğraflardır. Tutanaklara eklenen fotoğraflar da yalnızca telefonunuzda kalır ve siz paylaşmadıkça hiçbir yere gönderilmez. Uygulamanın kendi sunucusu yoktur. Bu bilgiler bize ya da üçüncü kişilere gönderilmez ve hesap açmanız gerekmez.</p>
+<h2>2. Tutanaktaki kişiler</h2>
+<p>Tutanağa başka kişilerin bilgilerini yazabilirsiniz. Bu bilgileri yalnızca görevinizin gerektirdiği kadar girin ve yalnızca yetkili kişilerle paylaşın.</p>
 
-<h2>2. Paylaşım ve yedekleme sizin kontrolünüzdedir</h2>
-<p>Bir notu, tutanağı, takvimi ya da CV'yi paylaştığınızda veya yedek aldığınızda, bu işlem yalnızca sizin seçtiğiniz uygulama ya da konum üzerinden yapılır. Örnek olarak WhatsApp, e-posta ya da dosya klasörü verilebilir. Bu işlemleri yalnızca siz başlatırsınız.</p>
+<h2>3. Paylaşım ve yedekleme</h2>
+<p>Paylaşımı ve yedeklemeyi yalnızca siz başlatırsınız. Yedek kodu şifreli değildir; kodu ele geçiren kişi bilgilerinizi okuyabilir. Kodu güvenli bir yerde saklayın. Fotoğraflar yedeğe girmez.</p>
 
-<h2>3. Reklamlar (Google AdMob)</h2>
-<p>Uygulama ücretsizdir ve Google AdMob reklamları gösterir. Reklam göstermek için Google, cihazınızdan bazı bilgileri toplayabilir: reklam kimliği, IP adresi, cihaz ve uygulama bilgileri ile reklam etkileşimleri. Bu veriler Google'ın kendi politikalarına göre işlenir:</p>
+<h2>4. Reklamlar (Google AdMob)</h2>
+<p>Uygulama ücretsizdir ve Google AdMob reklamları gösterir. Google; IP adresini (yaklaşık konum için), uygulama kullanımı ve reklam etkileşimlerini, performans ve çökme bilgilerini, reklam kimliği ve benzeri cihaz kimliklerini toplar; bunları reklam, ölçüm ve sahteciliği önleme amacıyla kullanır. Bu veriler Google'ın kendi politikalarına göre işlenir:</p>
 <ul>
 <li><a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a></li>
 <li><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, iş ortaklarının sitelerini veya uygulamalarını kullandığınızda verileri nasıl kullanır?</a></li>
 </ul>
-<p>Telefonunuzun ayarlarında reklam kimliğinizi sıfırlayabilir veya silebilirsiniz. Böylece kişiselleştirilmiş reklamları sınırlarsınız.</p>
+<p>Reklam kimliğinizi telefon ayarlarından sıfırlayabilir veya silebilirsiniz.</p>
 
-<h2>4. Uygulama izinleri</h2>
-<ul>
-<li>Bildirim ve alarm izinleri: vardiya, devriye ve maaş günü hatırlatmaları için kullanılır.</li>
-<li>İnternet: yalnızca reklamların yüklenmesi için kullanılır.</li>
-<li>Pil kısıtlamasını kaldırma: uygulama ilk açıldığında, alarmların zamanında çalabilmesi için bu izin istenir.</li>
-<li>Fotoğraf seçimi ve kamera: isteğe bağlı profil fotoğrafı ve olay tutanağına eklenen fotoğraflar için kullanılır. Seçtiğiniz ya da çektiğiniz fotoğraflar yalnızca telefonunuzda saklanır.</li>
-<li>Arama: Acil Arama ve uygulamadaki diğer "Ara" düğmelerine bastığınızda telefonunuzun arama ekranı açılır. Uygulama sizin onayınız olmadan arama yapmaz.</li>
-<li>Harita: "Yol Tarifi" düğmesine, bir adrese veya haritaya dokunduğunuzda telefonunuzdaki harita uygulaması açılır.</li>
-</ul>
+<h2>5. İzinler</h2>
+<p>Bildirim ve alarm izinleri hatırlatmalar için, internet yalnızca reklamlar için kullanılır. Alarmların zamanında çalması için pil kısıtlamasını kaldırmanız istenir. Kamera ve fotoğraf seçimi, profil ve tutanak fotoğrafları içindir. "Ara" düğmeleri telefonun arama ekranını açar; uygulama kendiliğinden arama yapmaz.</p>
 
-<h2>5. Verilerin silinmesi</h2>
-<p>Bilgileriniz yalnızca telefonunuzda durduğu için uygulamayı kaldırdığınızda veya uygulama verilerini temizlediğinizde tamamen silinir. Bizde sizinle ilgili herhangi bir kayıt bulunmaz.</p>
+<h2>6. Saklama ve silme</h2>
+<p>Bilgileriniz siz silene kadar telefonda kalır. Uygulamayı kaldırdığınızda veya verilerini temizlediğinizde silinir. Paylaştığınız veya kaydettiğiniz belge ve yedekler ise bulundukları yerde kalır.</p>
 
-<h2>6. Çocuklar</h2>
-<p>Uygulama özel güvenlik görevlilerine yöneliktir ve 18 yaşından küçükler için tasarlanmamıştır.</p>
+<h2>7. Çocuklar</h2>
+<p>Uygulama özel güvenlik görevlilerine ve adaylarına yöneliktir; 18 yaşından küçükler için tasarlanmamıştır.</p>
 
-<h2>7. Resmî bağlantı yoktur</h2>
-<p>Özel Güvenlik+, özel güvenlik görevlileri için bağımsız olarak geliştirilmiş kişisel bir mobil uygulamadır. T.C. İçişleri Bakanlığı, Emniyet Genel Müdürlüğü veya herhangi bir kamu kurum ve kuruluşu ile resmî bir bağlantısı bulunmamaktadır.</p>
+<h2>8. Resmî bağlantı yoktur</h2>
+<p>Uygulama bağımsızdır; T.C. İçişleri Bakanlığı, Emniyet Genel Müdürlüğü veya herhangi bir kamu kurumuyla bağlantısı yoktur. Sınava hazırlık soruları çalışma amacıyla hazırlanmıştır, resmî sınav sorusu değildir.</p>
 
-<h2>8. Değişiklikler</h2>
-<p>Bu politika güncellenirse yeni hâli bu sayfada, yeni yürürlük tarihiyle yayımlanır.</p>
+<h2>9. Değişiklikler</h2>
+<p>Güncellenen politika, yeni yürürlük tarihiyle yayımlanır.</p>
 
-<h2>9. İletişim</h2>
-<p>Sorularınız için: <a href="mailto:dinc-yazilim@proton.me">dinc-yazilim@proton.me</a></p>
-
-<footer>© 2026 Dinç Yazılım ve Teknoloji. Tüm hakları saklıdır.</footer>
+<h2>10. İletişim</h2>
+<p><a href="mailto:dinc-yazilim@proton.me">dinc-yazilim@proton.me</a></p>
+</div>
 </main>
+<footer>© 2026 Dinç Yazılım Stüdyosu. Tüm hakları saklıdır.</footer>
 </body>
-  </html>
+</html>
